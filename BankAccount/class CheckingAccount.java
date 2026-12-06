@@ -2,7 +2,7 @@ class  CheckingAccount extends Account{
 
     
     CheckingAccount(String owner, double rate){
-        super(owner, rate);
+        super(owner, rate); //가장 먼저 나와야함 
     }
 
     @Override

@@ -9,7 +9,8 @@ abstract class Account{
     public Account(String owner, double rate){
         this.owner = owner;
         interestRate = rate;
-        this.number = generateAcctNum();
+        balance = 0;
+        number = generateAcctNum();
     }
     public int getBalance(){
         return balance;
